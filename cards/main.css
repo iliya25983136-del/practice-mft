@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+:root {
+  --font-sans: "Vazirmatn", sans-serif;
+}
+
+@layer utilities {
+  .font-sans {
+    font-family: var(--font-sans);
+  }
+}
